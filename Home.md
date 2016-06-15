@@ -1,2 +1,18 @@
 Welcome to the dojoAtdd wiki!
 
+## Instalaciones necesarias
+
+* Sala donde puedan estar 10 personas.
+* Puestos para hacer pair programming.
+* Mesas rectas.
+* Dos monitores, dos ratones, dos teclados sobre el mismo equipo.
+* Proyector en la sala para poder ver la solución que está realizando cada equipo.
+
+## Precondiciones
+
+* Conocimientos de javascript.
+* Haber montado un proyecto en javascript que implementa el proyecto de test.
+* Que pase las pruebas de aceptación.
+* Que pase las pruebas unitarias.
+* La revisión de código del problema introductorio
+
