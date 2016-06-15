@@ -14,5 +14,5 @@ Welcome to the dojoAtdd wiki!
 * Haber montado un proyecto en javascript que implementa el proyecto de test.
 * Que pase las pruebas de aceptación.
 * Que pase las pruebas unitarias.
-* La revisión de código del problema introductorio
+* La revisión de código del problema introductorio.
 
