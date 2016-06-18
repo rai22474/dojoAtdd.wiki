@@ -24,8 +24,3 @@ Welcome to the dojoAtdd wiki!
 * Chai. http://chaijs.com
 * Restify. http://restify.com
 
-## Features propuestas para el dojo
-
-### Añadir un nuevo producto a la cuenta
-
-
