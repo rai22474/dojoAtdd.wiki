@@ -1,4 +1,3 @@
-Welcome to the dojoAtdd wiki!
 
 ## Instalaciones necesarias
 
