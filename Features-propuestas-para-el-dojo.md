@@ -36,7 +36,7 @@ Feature: Add item to a checkout with items added
     Then the checkout has "6.23 EUR" in the total value
 ```
 
-## Añadir un artículo a la cuenta con otro existente
+## Añadir un artículo con un precio especial
 
 ```
 Feature: Add quantity of items to a checkout
