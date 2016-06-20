@@ -24,14 +24,28 @@ Feature: Add item to a checkout
 ## Añadir un artículo a la cuenta con otro existente
 
 ```
-Feature: Add item to a checkout
+Feature: Add item to a checkout with items added
+  In order to 
+  As a clerk
+  I want to add new item 
+
+  Scenario: Add item to checkout with an item added
+    Given an existing checkout with code "1"
+    And has "Aceite" added
+    When a supermarket clerk want add a "Leche"
+    Then the checkout has "6.23 EUR" in the total value
+```
+
+## Añadir un artículo a la cuenta con otro existente
+
+```
+Feature: Add quantity of items to a checkout
   In order to 
   As a clerk
   I want to add new item 
 
   Scenario: Add item to an empty checkout
     Given an existing checkout with code "1"
-    And has "Aceite" added
-    When a supermarket clerk want add a "Leche"
-    Then the checkout has "6.23 EUR" in the total value
+    When a supermarket clerk want add a "6" unit of "Leche"
+    Then the checkout has "4.6 EUR" in the total value
 ```
