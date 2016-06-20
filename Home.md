@@ -14,12 +14,3 @@
 * Que pase las pruebas de aceptación.
 * Que pase las pruebas unitarias.
 * La revisión de código del problema introductorio.
-
-## Librerías que vamos a utilizar
-
-* Cucumberjs. https://cucumber.io
-* Mocha. https://mochajs.org
-* Sinon. http://sinonjs.org
-* Chai. http://chaijs.com
-* Restify. http://restify.com
-
