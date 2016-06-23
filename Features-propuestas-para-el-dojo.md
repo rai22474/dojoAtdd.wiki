@@ -12,7 +12,7 @@
 
 ```
 Feature: Add item to a checkout
-  In order to 
+  In order to sell an item to a customer
   As a clerk
   I want to add new item 
 
@@ -21,13 +21,14 @@ Feature: Add item to a checkout
     When a supermarket clerk want add a "Aceite"
     Then the checkout has "5.23 EUR" in the total value
 ```
+
 ## Añadir un artículo a la cuenta con otro existente
 
 ```
 Feature: Add item to a checkout with items added
-  In order to 
+  In order to sell an item to a customer
   As a clerk
-  I want to add new item 
+  I want to add a second item to existing account with items
 
   Scenario: Add item to checkout with an item added
     Given an existing checkout with code "1"
@@ -40,11 +41,11 @@ Feature: Add item to a checkout with items added
 
 ```
 Feature: Add quantity of items to a checkout
-  In order to 
+  In order to sell an item to a customer 
   As a clerk
-  I want to add new item 
+  I want to apply an special price
 
-  Scenario: Add item to an empty checkout
+  Scenario: Apply special price when multiple articles are sold
     Given an existing checkout with code "1"
     When a supermarket clerk want add a "6" unit of "Leche"
     Then the checkout has "4.6 EUR" in the total value
