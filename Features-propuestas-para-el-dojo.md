@@ -32,7 +32,7 @@ Feature: Add item to a checkout with some previous items
 
   Scenario: Add item to a checkout with a previous item
     Given an existing checkout with code "1"
-    And has "Aceite" added
+    And had "Aceite" added
     When a supermarket clerk wants to add a "Leche" item
     Then the checkout will have "6.23 EUR" in the total value
 ```
